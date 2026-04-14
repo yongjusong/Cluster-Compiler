@@ -24,6 +24,22 @@ ClusterKit/
 
 As source code and tooling are added, update this section so new contributors can onboard quickly.
 
+## UI / Screen Preview (Latest Attempt)
+
+As of **April 14, 2026 (UTC)**, this repository does not yet contain runnable frontend/UI source files (for example `web/`, `app/`, `src/`, or static HTML assets), so a current UI screen cannot be generated from this codebase.
+
+Attempt result:
+
+| Date (UTC) | What was checked | Result |
+| --- | --- | --- |
+| 2026-04-14 | Repository files and available tools | No frontend runtime target found, so there is no UI screenshot to publish yet. |
+
+When a frontend entry point is added, this section should be updated with:
+
+1. Run command for local UI startup.
+2. Captured latest screen image path.
+3. Brief release note for what changed visually.
+
 ## Quick Start
 
 1. Clone the repository.
@@ -53,6 +69,7 @@ Contributions are welcome. To keep changes easy to review:
 - [ ] Define core modules and interfaces.
 - [ ] Add basic lint/test automation.
 - [ ] Expand usage examples and developer docs.
+- [ ] Add frontend/UI module and publish first screenshot in this README.
 
 ## License
 
